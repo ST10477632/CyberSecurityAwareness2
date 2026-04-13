@@ -4,6 +4,7 @@ namespace CyberSecurityAwareness2
 {
     internal class AsciiArt
     {
+        // Displays the ASCII art banner for the Cybersecurity Awareness Bot.
         public static void Show()
         {
             Console.ForegroundColor = ConsoleColor.Cyan;
@@ -15,7 +16,7 @@ namespace CyberSecurityAwareness2
    ___) | (__| | | | (_) | (_) | |_| | (_) | | | |
   |____/ \___|_| |_|\___/ \___/ \__|_|\___/|_| |_|
 
-        CYBERSECURITY AWARENESS BOT
+    ****** CYBERSECURITY AWARENESS BOT ******
 ==================================================
 ");
             Console.ResetColor();

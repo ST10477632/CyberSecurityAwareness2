@@ -9,26 +9,38 @@ namespace CyberSecurityAwareness2
         {
             Console.ForegroundColor = ConsoleColor.Green;
             TypeText($"\nHello {name}!");
-            TypeText("Welcome to the Cybersecurity Awareness Bot.");
+            TypeText("👋Welcome to the Cybersecurity Awareness Bot.");
             TypeText("Ask me about my purpose, passwords, phishing, and safe browsing.");
             TypeText("Type 'exit' anytime to quit.\n");
             Console.ResetColor();
         }
-
+        //Gets the user 's name and validates it to ensure it contains only letters and is not empty.
         public static string GetUserName()
         {
             Console.Write("Enter your name: ");
             string name = Console.ReadLine();
 
-            while (string.IsNullOrWhiteSpace(name))
+            while (string.IsNullOrWhiteSpace(name) || ContainsNumber(name))
             {
                 Console.ForegroundColor = ConsoleColor.Yellow;
-                Console.Write("Name cannot be empty. Try again: ");
+                Console.Write("Invalid name. Please enter letters only: ");
                 Console.ResetColor();
                 name = Console.ReadLine();
             }
+
             return name;
         }
+
+        private static bool ContainsNumber(string input)
+        {
+            foreach (char c in input)
+            {
+                if (char.IsDigit(c))
+                    return true;
+            }
+            return false;
+        }
+        //Handles chatbot conversation loop
         public static void StartChat(string userName)
         {
         while (true)
@@ -48,7 +60,7 @@ namespace CyberSecurityAwareness2
             if (input.ToLower() == "exit")
             {
                 Console.ForegroundColor = ConsoleColor.Cyan;
-                TypeText("Goodbye! Stay safe online!");
+                TypeText("Goodbye! 🔒 Stay safe online!");
                 Console.ResetColor();
                 break;
             }
@@ -79,7 +91,13 @@ namespace CyberSecurityAwareness2
         if (input.Contains("safe browsing"))
             return "Avoid clicking unknown links, use secure websites (https), and keep your browser updated.";
 
-        return "I didn’t quite understand that. Could you rephrase?";
+        if (input.Contains("help"))
+                return"You can ask me about my purpose, passwords, phishing, and safe browsing. Type 'exit' to quit.";
+
+        if (input.Contains("malware")) 
+            return "Malware is harmful software. Use antivirus and keep your system updated.";
+
+            return "I didn’t quite understand that. Could you rephrase?";
     }
     private static void TypeText(string text)
     {
