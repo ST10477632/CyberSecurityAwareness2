@@ -97,7 +97,10 @@ namespace CyberSecurityAwareness2
         if (input.Contains("malware")) 
             return "Malware is harmful software. Use antivirus and keep your system updated.";
 
-            return "I didn’t quite understand that. Could you rephrase?";
+        if (input.Contains("Social engineering"))
+            return "Social engineering is a tactic where attackers manipulate people into revealing confidential information. Always be cautious and verify requests.";
+
+                return "I didn’t quite understand that. Could you rephrase?";
     }
     private static void TypeText(string text)
     {

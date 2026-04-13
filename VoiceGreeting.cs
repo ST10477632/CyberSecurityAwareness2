@@ -12,7 +12,7 @@ namespace CyberSecurityAwareness2
             string path_directory = AppDomain.CurrentDomain.BaseDirectory;
             WriteLine($"{path_directory}");
             string recordPath = path_directory.Replace("\\bin\\Debug", "");
-            string voiceFile = Path.Combine(recordPath, "Mrsir.wav");
+            string voiceFile = Path.Combine(recordPath, "george.wav");
 
             PlayVoice(voiceFile);
         }
@@ -22,7 +22,7 @@ namespace CyberSecurityAwareness2
             {
                 if (!File.Exists(voice))
                 {
-                    WriteLine("Mrsir.wav file not found.");
+                    WriteLine("george.wav file not found.");
                     return;
                 }
 
