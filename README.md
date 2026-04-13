@@ -124,7 +124,7 @@ Special characters are used within the console interface to improve readability 
 Examples of special characters used or that can be used in the interface:
 
 Borders and separators: = - * #
-Decorative symbols: ★ ✔ ➜ ►
+Decorative symbols: 
 Section dividers:
 ========================================
 ******** CYBERSECURITY AWARENESS ********
