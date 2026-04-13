@@ -144,6 +144,23 @@ Invalid user input
 
 This ensures the program does not crash unexpectedly.
 
+Continuous Integration (CI)
+
+GitHub Actions is used to automatically build the project when changes are pushed to the repository.
+
+CI ensures:
+
+Code compiles successfully
+Errors are detected early
+Project reliability is maintained
+GitHub Actions Workflow Example
+
+Create a file in your repository at:
+
+.github/workflows/dotnet.yml
+
+Add the following workflow configuration:
+
 GitHub Repository
 
 The project is managed using GitHub for version control.
