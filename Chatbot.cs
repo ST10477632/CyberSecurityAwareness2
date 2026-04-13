@@ -102,6 +102,8 @@ namespace CyberSecurityAwareness2
 
         if (input.Contains("two-factor authentication") || input.Contains("2fa"))
                 return "Two-factor authentication adds an extra layer of security by requiring a second form of verification, like a code sent to your phone.";
+            
+
             return "I didn’t quite understand that. Could you rephrase?";
     }
     private static void TypeText(string text)
